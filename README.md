@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 🏭 Navexa WMS — Warehouse Automation & Robotics Fleet Management
+# Navexa WMS: Warehouse Automation & Robotics Fleet Management
 
 ### Synchronizing autonomous robotics, floor throughput, and live logistics dispatch in an interactive digital twin environment.
 
@@ -13,7 +13,7 @@
 
 ---
 
-## ✨ Overview
+## Overview
 
 **Navexa WMS** is a warehouse management and automation platform designed to connect physical warehouse operations with real-time digital-twin visualization. By combining interactive floor-plan tracking, autonomous guided vehicle (AGV) monitoring, and live logistics dispatch controls, the platform gives operators a clearer view of warehouse activity and robotics fleet performance.
 
@@ -21,24 +21,24 @@ I conceptualized and built the interactive web workspace for Navexa WMS, replaci
 
 ---
 
-## 💼 Why Teams (and Clients) Love This
+## Why Teams (and Clients) Love This
 
-- 🤖 **Autonomous Robotics Monitoring** — Visualize AGV transporter activity and fleet movement within an interactive warehouse environment
-- 🗺️ **Interactive Digital Twin Floor Plan** — Represent warehouse spaces through a schematic interface that makes operational activity easier to understand
-- 🛣️ **Live Robot Route Visualization** — Track transporter routes directly on the floor plan for improved spatial awareness
-- 🔋 **Battery Telemetry Monitoring** — View robot battery levels to help operators understand charging requirements
-- ⚡ **Charging Station Visibility** — Identify charging locations and monitor their place within warehouse operations
-- 🎮 **Immediate Robot Task Delegation** — Access contextual controls to assign charging, parking, and delivery tasks
-- 🪟 **Glassmorphism Flyout Drawers** — Use responsive, layered control panels to manage robot actions without losing floor-plan context
-- 📊 **Daily Pick Rate Analytics** — Monitor picking activity through dedicated operational KPI cards
-- 📦 **Real-Time Floor Workload** — Understand current warehouse workload through modular telemetry components
-- 🧩 **Modular Dashboard Components** — Organize logistics metrics and fleet information into clear, reusable interface elements
-- 📱 **Responsive Web Workspace** — Adapt operational controls and monitoring interfaces to different screen sizes
-- 🎯 **Reduced Cognitive Overhead** — Replace dense tables with spatial visualizations and contextual controls that simplify complex decisions
+- **Autonomous Robotics Monitoring**: Visualize AGV transporter activity and fleet movement within an interactive warehouse environment
+- **Interactive Digital Twin Floor Plan**: Represent warehouse spaces through a schematic interface that makes operational activity easier to understand
+- **Live Robot Route Visualization**: Track transporter routes directly on the floor plan for improved spatial awareness
+- **Battery Telemetry Monitoring**: View robot battery levels to help operators understand charging requirements
+- **Charging Station Visibility**: Identify charging locations and monitor their place within warehouse operations
+- **Immediate Robot Task Delegation**: Access contextual controls to assign charging, parking, and delivery tasks
+- **Glassmorphism Flyout Drawers**: Use responsive, layered control panels to manage robot actions without losing floor-plan context
+- **Daily Pick Rate Analytics**: Monitor picking activity through dedicated operational KPI cards
+- **Real-Time Floor Workload**: Understand current warehouse workload through modular telemetry components
+- **Modular Dashboard Components**: Organize logistics metrics and fleet information into clear, reusable interface elements
+- **Responsive Web Workspace**: Adapt operational controls and monitoring interfaces to different screen sizes
+- **Reduced Cognitive Overhead**: Replace dense tables with spatial visualizations and contextual controls that simplify complex decisions
 
 ---
 
-## 🧱 How It Works
+## How It Works
 
 | Feature | Experience |
 |---|---|
@@ -51,9 +51,9 @@ I conceptualized and built the interactive web workspace for Navexa WMS, replaci
 
 ---
 
-## 🛠️ Design & Tech Stack
+## Design & Tech Stack
 
-**Product:** Navexa WMS — warehouse management and robotics fleet operations platform
+**Product:** Navexa WMS: warehouse management and robotics fleet operations platform
 
 **UI/UX Design:** Interactive schematic floor plans, digital-twin visualization, responsive layouts, and spatial information architecture
 
@@ -69,7 +69,7 @@ This design and development approach transforms warehouse operations into a **sp
 
 ---
 
-## 🎯 Who This Is For
+## Who This Is For
 
 - Warehouse operators managing autonomous robotics fleets
 - Logistics companies modernizing warehouse operations and dispatch workflows
@@ -79,28 +79,28 @@ This design and development approach transforms warehouse operations into a **sp
 
 ---
 
-## 🤝 Let's Build Yours
+## Let's Build Yours
 
 Navexa WMS showcases how thoughtful interface design and interactive web development can bridge physical warehouse operations with digital-twin technology.
 
-If you're building a warehouse management system, robotics fleet dashboard, logistics platform, or industrial automation product, I can help bring your vision to life — from product strategy and UI/UX design to interactive, scalable web application development.
+If you're building a warehouse management system, robotics fleet dashboard, logistics platform, or industrial automation product, I can help bring your vision to life: from product strategy and UI/UX design to interactive, scalable web application development.
 
 ---
 
-## 👨‍💻 About the Developer
+## ‍ About the Developer
 
-**Haseeb P.** — Mobile App Developer | iOS & Android | UI/UX Designer | Flutter, React
+**Haseeb P.**: Mobile App Developer | iOS & Android | UI/UX Designer | Flutter, React
 
-I help founders and businesses turn complex ideas into seamless, scalable digital products — without wasting time or money on poor execution.
+I help founders and businesses turn complex ideas into smooth, scalable digital products: without wasting time or money on poor execution.
 
 **Why Work With Me?**
 
-- 🏆 **10+ Years of Experience** leading UI/UX design & product development
-- 📱 **2M+ Users** interacting with mobile/web apps I've designed & built
-- 🔁 **End-to-End Delivery** — from wireframes & Figma design systems to high-fidelity prototypes and cross-platform mobile development
-- ⚙️ **Core Services:** Mobile & Web UI/UX, Design Systems, App Development, Product Strategy (MVP scoping & roadmaps)
-- 🧰 **Tools & Tech:** Figma, Adobe CS, Flutter, React Native, Node.js, Design Systems
+- **10+ Years of Experience** leading UI/UX design & product development
+- **2M+ Users** interacting with mobile/web apps I've designed & built
+- **End-to-End Delivery**: from wireframes & Figma design systems to high-fidelity prototypes and cross-platform mobile development
+- **Core Services:** Mobile & Web UI/UX, Design Systems, App Development, Product Strategy (MVP scoping & roadmaps)
+- **Tools & Tech:** Figma, Adobe CS, Flutter, React Native, Node.js, Design Systems
 
-📧 **Email:** ha33267@gmail.com
+ **Email:** ha33267@gmail.com
 
-> 💬 Have an app idea, design prototype, or platform ready to bring to life? Let's talk.
+> Have an app idea, design prototype, or platform ready to bring to life? Let's talk.
